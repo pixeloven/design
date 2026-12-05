@@ -17,10 +17,11 @@ outcome: "Waymark selected on 2026-10-25 and published in brand 0.3.0; Threshold
 
 **Waymark selected · October 25, 2026.** The operator selected the angular W
 after reviewing these three options. Solid is the primary form; Inset is the
-companion for favicons, app icons and avatars. The production masters now live
-in `packages/brand/sources`, published as Warden in brand 0.3.0 and adopted in
-[Warden #81](https://github.com/pixeloven/warden/pull/81) (private). That merged consumer
-change passed owned-fixture acceptance; customer deployment remains separate.
+companion for favicons, app icons and avatars. The production masters were
+published as Warden in brand 0.3.0 and adopted in
+[Warden #81](https://github.com/pixeloven/warden/pull/81) (private). Brand 0.4.0
+removed them when the Warden name was retired
+([DDR-0020](../../../decisions/0020-retire-warden-marks.md)).
 
 This directory preserves the original study sources and their dated unapproved
 metadata. Threshold and Branch were not selected; they are archived as

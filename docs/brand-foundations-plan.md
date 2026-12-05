@@ -4,6 +4,8 @@
 and native shared controls are published. Lattice's accepted redesign and
 Warden's foundation adoption are merged. Documentation publication and Harmony's
 Storybook refresh follow the [brand-review closeout](brand-review-closeout.md).
+Warden's marks were later retired with its name
+([DDR-0020](../decisions/0020-retire-warden-marks.md)).
 
 PixelOven is the parent; Lattice is a product. The operator approved Solid as
 the primary figure, Inset for icons, Cool/Warm themes, and Acid/electric Violet
