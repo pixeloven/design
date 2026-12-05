@@ -8,6 +8,7 @@ sources:
 affects:
   - pxo:a11y/settings
   - pxo:a11y/checklist
+  - packages/tokens
 ---
 
 # DDR-0019: Design tokens split into an accessible base and a light persona layer

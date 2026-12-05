@@ -40,7 +40,8 @@
       "supersedes": [],
       "superseded_by": [],
       "decisions": [
-        "pxo:ddr/0016"
+        "pxo:ddr/0016",
+        "pxo:ddr/0019"
       ],
       "sources": [
         "Bridge accessibility brief, 2026-11-21, sections 3.5 and 4, with its advisor answers (section 8)",
@@ -63,7 +64,8 @@
       "supersedes": [],
       "superseded_by": [],
       "decisions": [
-        "pxo:ddr/0016"
+        "pxo:ddr/0016",
+        "pxo:ddr/0019"
       ],
       "sources": [
         "Bridge accessibility brief, 2026-11-21, sections 1 and 2, with its advisor answers (section 8)",
@@ -694,7 +696,8 @@
       "superseded_by": [],
       "affects": [
         "pxo:a11y/settings",
-        "pxo:a11y/checklist"
+        "pxo:a11y/checklist",
+        "packages/tokens"
       ],
       "sources": [
         "Operator decision, 2026-11-22, Bridge art call A9 (verbatim pick: 'Accept all (Recommended)'; answer to A9: 'Yes')"

@@ -6,7 +6,7 @@ status: proposed
 since: catalog-2026.11
 owners: [design]
 consumers: [bridge]
-decisions: [pxo:ddr/0016]
+decisions: [pxo:ddr/0016, pxo:ddr/0019]
 sources:
   - "Bridge accessibility brief, 2026-11-21, sections 3.5 and 4, with its advisor answers (section 8)"
   - "Bridge candidates 3 and 5, reviewed against this checklist in two rounds each"
