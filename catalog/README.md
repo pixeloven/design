@@ -124,7 +124,7 @@ tier: pattern
 status: proposed
 since: catalog-YYYY.MM
 owners: [design]
-consumers: [lattice, warden]
+consumers: [lattice]
 supersedes: []
 superseded_by: []
 decisions: [pxo:ddr/NNNN]

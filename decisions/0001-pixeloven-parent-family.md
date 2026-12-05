@@ -1,7 +1,8 @@
 ---
 id: pxo:ddr/0001
 title: PixelOven is the parent; Lattice and Warden are products
-status: accepted
+status: superseded
+superseded_by: [pxo:ddr/0020]
 date: 2026-09-29
 sources:
   - docs/brand-foundations-plan.md#approved-brand-foundations
@@ -12,7 +13,7 @@ affects:
 
 # DDR-0001: PixelOven is the parent; Lattice and Warden are products
 
-**Status:** accepted · **Date:** 2026-09-29, first written in the foundations
+**Status:** superseded by [DDR-0020](0020-retire-warden-marks.md) on 2026-12-05 · **Date:** 2026-09-29, first written in the foundations
 plan; Warden is named in the brand-family guide (2026-10-23).
 **Backfilled** on 2026-11-21. This record adds no new content.
 

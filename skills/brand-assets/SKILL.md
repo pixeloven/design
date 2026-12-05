@@ -29,7 +29,7 @@ family reads as one brand at a glance and the marks still differ at 24px.
 | Tier | Meaning | Freedom |
 |---|---|---|
 | `parent` | PixelOven itself. Exactly one, asserted. | the reference all others answer to |
-| `product` | a thing we ship and name (Lattice, Warden) | its own figure, shared palette |
+| `product` | a thing we ship and name (Lattice) | its own figure, shared palette |
 | `family` | a member of a named set (the `*-axi` tools) | shares a motif with its siblings, differs by one element |
 
 The `*-axi` family is the case to think about before inventing a scheme: eight

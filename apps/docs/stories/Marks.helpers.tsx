@@ -118,7 +118,7 @@ export function MarkGrid() {
 
 const TIERS: [string, string, string][] = [
   ["parent", "PixelOven itself. Exactly one, asserted by test.", "the reference all others answer to"],
-  ["product", "a thing we ship and name (Lattice, Warden)", "its own figure, shared palette"],
+  ["product", "a thing we ship and name (Lattice)", "its own figure, shared palette"],
   ["family", "a member of a named set (the *-axi tools)", "shares a motif with its siblings, differs by one element"],
 ]
 

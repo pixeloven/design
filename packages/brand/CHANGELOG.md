@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.4.0
+
+- **Breaking:** retire Warden's marks on the operator's 2026-12-05 decision to
+  retire the Warden name ("One product, one brand"); Lattice is the only
+  product identity. Removed: the `warden` registry entry, `marks/warden.svg`,
+  `sources/solid/warden.svg`, `sources/inset/warden.svg` and every generated
+  `dist/assets/warden/` lockup, favicon, app and maskable export. Consumers
+  that resolve any of these paths must stay on 0.3.0 until they move to Lattice.
+- Remove Warden's approved-geometry fixtures and legacy-export test. PixelOven
+  and Lattice artwork, exports and asset contracts are unchanged.
+
 ## 0.3.0
 
 - Add Warden as a product identity using the approved Waymark angular W, with

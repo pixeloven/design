@@ -66,12 +66,12 @@ established capabilities.
 
 ## Brand Commitments
 
-PixelOven is the parent; Lattice and Warden are products. Carry forward the
+PixelOven is the parent; Lattice is its one product. Carry forward the
 operator-approved modern, minimalist cyberpunk direction, Cool/Warm themes,
 Acid/electric Violet accents, readable Plex typography, and Solid/Inset identity
-roles. PixelOven and Lattice figures are approved; the operator selected
-Warden's Waymark figure on October 25. Its Solid/Inset exports join brand 0.3.0;
-Threshold and Branch remain unselected historical studies. These commitments
+roles. PixelOven and Lattice figures are approved. The Warden name was retired
+on December 5, 2026, and brand 0.4.0 removes its marks; Waymark, Threshold and
+Branch remain historical studies. These commitments
 constrain the study rather than initiating
 a new visual-world selection.
 

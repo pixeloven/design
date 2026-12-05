@@ -117,9 +117,9 @@ reduced motion. Shared native controls introduce no motion themselves.
 Canonical small corners serve controls, base corners serve cards and large
 corners serve the desktop composer. Compact markers/list rows/phone panels use
 extra-small corners. Solid/Inset geometry remains angular. PixelOven and Lattice
-figures come from `@pixeloven/brand`. The operator selected Warden's Waymark
-figure on October 25; its unchanged Solid/Inset masters join the same registry
-in brand 0.3.0. Threshold and Branch remain historical studies outside it.
+figures come from `@pixeloven/brand`. The Warden name was retired on
+December 5, 2026, and brand 0.4.0 removes Waymark from the registry; the study
+renders Waymark, Threshold and Branch from the historical identity study.
 
 ## Components
 

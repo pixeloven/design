@@ -399,11 +399,13 @@
     {
       "id": "pxo:ddr/0001",
       "title": "PixelOven is the parent; Lattice and Warden are products",
-      "status": "accepted",
+      "status": "superseded",
       "date": "2026-09-29",
       "path": "decisions/0001-pixeloven-parent-family.md",
       "supersedes": [],
-      "superseded_by": [],
+      "superseded_by": [
+        "pxo:ddr/0020"
+      ],
       "affects": [
         "packages/brand"
       ],
@@ -447,11 +449,13 @@
     {
       "id": "pxo:ddr/0004",
       "title": "Warden's identity is Waymark",
-      "status": "accepted",
+      "status": "superseded",
       "date": "2026-10-25",
       "path": "decisions/0004-warden-waymark.md",
       "supersedes": [],
-      "superseded_by": [],
+      "superseded_by": [
+        "pxo:ddr/0020"
+      ],
       "affects": [
         "packages/brand",
         "pxo:study/warden-identity"
@@ -701,6 +705,26 @@
       ],
       "sources": [
         "Operator decision, 2026-11-22, Bridge art call A9 (verbatim pick: 'Accept all (Recommended)'; answer to A9: 'Yes')"
+      ]
+    },
+    {
+      "id": "pxo:ddr/0020",
+      "title": "Lattice is the one product; Warden's marks are retired",
+      "status": "accepted",
+      "date": "2026-12-05",
+      "path": "decisions/0020-retire-warden-marks.md",
+      "supersedes": [
+        "pxo:ddr/0001",
+        "pxo:ddr/0004"
+      ],
+      "superseded_by": [],
+      "affects": [
+        "packages/brand",
+        "pxo:study/warden-identity"
+      ],
+      "sources": [
+        "Operator decision, 2026-12-05, retiring the Warden name",
+        "Operator decision, 2026-11-28, naming the product brand Lattice"
       ]
     }
   ]
