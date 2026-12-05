@@ -683,6 +683,22 @@
       "sources": [
         "Operator decision, 2026-11-22, on the Bridge art target, from a side-by-side review of the harbour and Low Vesper scenes in voxel (S1) and low-poly (S2)"
       ]
+    },
+    {
+      "id": "pxo:ddr/0019",
+      "title": "Design tokens split into an accessible base and a light persona layer",
+      "status": "accepted",
+      "date": "2026-11-22",
+      "path": "decisions/0019-token-split-accessible-base-persona-layer.md",
+      "supersedes": [],
+      "superseded_by": [],
+      "affects": [
+        "pxo:a11y/settings",
+        "pxo:a11y/checklist"
+      ],
+      "sources": [
+        "Operator decision, 2026-11-22, Bridge art call A9 (verbatim pick: 'Accept all (Recommended)'; answer to A9: 'Yes')"
+      ]
     }
   ]
 }
