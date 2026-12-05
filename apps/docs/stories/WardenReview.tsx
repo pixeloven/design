@@ -101,7 +101,7 @@ export function WardenReview({ initialPage = "workspace", initialConcept = "waym
           <h3>What this proposal demonstrates</h3>
           <p>This is a local interaction study with synthetic issues. Epics, Stories, Tasks, Bugs and Spikes are types of the same work record. The study does not connect to Warden, generate plans with AI, dispatch agents or change a vault. Responsibility identifies accountability, not current execution.</p>
           <p>The production MVP now implements shared UI/MCP authoring, refinement, durable relationships and order, and explicit Epic acceptance. Its owned-vault journey passed ingestion and restart validation in <a href="https://github.com/pixeloven/warden/pull/80">Warden #80</a> (private). This local study still uses sample work; it does not certify a customer deployment.</p>
-          <p>Approval, Request changes (the existing Send back operation) and direct Move have distinct consequences. Creating work in Todo does not approve a plan or start execution. Waymark is Warden’s selected identity; publication and adoption are separate from this sample workspace.</p>
+          <p>Approval, Request changes (the existing Send back operation) and direct Move have distinct consequences. Creating work in Todo does not approve a plan or start execution. Waymark was Warden’s selected identity before the name was retired (DDR-0020); this sample workspace publishes nothing.</p>
         </div>
       </details>
     </div>
@@ -110,7 +110,7 @@ export function WardenReview({ initialPage = "workspace", initialConcept = "waym
       <div className="wr-family" aria-label="PixelOven family alongside the Warden preview">
         <div><ReviewMark svg={pixeloven} size={56} /><span>PixelOven</span><small>Approved parent</small></div>
         <div><ReviewMark svg={lattice} size={56} /><span>Lattice</span><small>Approved product</small></div>
-        <div><ReviewMark svg={selected.solid} size={56} /><span>Warden</span><small>{selected.name} · {approved ? "Selected identity" : "Unselected alternative"}</small></div>
+        <div><ReviewMark svg={selected.solid} size={56} /><span>Warden</span><small>{selected.name} · {approved ? "Former selection · retired" : "Unselected alternative"}</small></div>
       </div>
       <section className="wr-placement" ref={comparison} tabIndex={-1} aria-labelledby="placement-title">
         <h3 id="placement-title">{selected.name} in use</h3>
@@ -132,7 +132,7 @@ export function WardenReview({ initialPage = "workspace", initialConcept = "waym
           <div className="wr-concept-actions"><Button aria-pressed={concept === item.id} onClick={() => { setConcept(item.id); requestAnimationFrame(() => { comparison.current?.focus({ preventScroll: true }); comparison.current?.scrollIntoView({ block: "start" }); }) }}>{concept === item.id ? `${item.name} in preview` : `Preview ${item.name}`}</Button><Button onClick={() => { setConcept(item.id); setPage("workspace"); requestAnimationFrame(() => { workspace.current?.focus({ preventScroll: true }); window.scrollTo({ top: 0 }); }) }}>Try in workspace</Button></div>
         </div>
       </section>)}
-      <p className="wr-study-note">Waymark is the selected Warden identity. Comparing an alternative changes this preview only; it does not replace the decision or publish another mark. PixelOven and Lattice keep their approved artwork.</p>
+      <p className="wr-study-note">Waymark was the selected Warden identity before the name was retired (DDR-0020). Comparing an alternative changes this preview only; it does not publish another mark. PixelOven and Lattice keep their approved artwork.</p>
     </main>}
   </div>
 }
