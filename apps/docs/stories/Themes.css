@@ -37,11 +37,5 @@
 .theme-health[hidden] { display: none; }
 .theme-health strong { color: var(--pxo-status-warning); }
 .theme-health p { margin-block: .5rem 1rem; }
-.theme-task { display: flex; justify-content: space-between; align-items: start; flex-wrap: wrap; gap: 1.5rem 2rem; padding-block: 1.5rem; border-top: 1px solid var(--pxo-border); }
-.theme-task > div:first-child { flex: 2 1 19rem; }
-.theme-task p { margin-top: .65rem; }
-.theme-task-actions { display: grid; gap: .75rem; flex: 1 1 11rem; }
-.theme-task-actions label { margin-bottom: -.25rem; }
-.theme-task-state { padding: 1rem 1.25rem; background: var(--pxo-surface); border-radius: var(--pxo-radius-sm); }
 .theme-footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--pxo-border); max-width: 70ch; }
 @media (max-width: 650px) { .theme-workspace { grid-template-columns: minmax(0,1fr); } .theme-results { border-right: 0; border-bottom: 1px solid var(--pxo-border); } .theme-results, .theme-note { padding: 1rem; } }

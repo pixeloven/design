@@ -3,7 +3,9 @@
 This is the standalone entry for the same typed workspace and identity study
 shown in Storybook under **Studies / Warden**. All work is synthetic; no API or
 vault writes occur. Waymark was selected on October 25; the other identity
-figures are retained as unselected historical studies.
+figures are retained as unselected historical studies. The Warden name was
+retired on December 5, 2026, and brand 0.4.0 removes Waymark; the preview reads
+all three figures from the historical identity study.
 
 **Review status:** the revised build follows the
 [Epic/Issue brief](../../../docs/warden-design-brief.md). The operator accepted

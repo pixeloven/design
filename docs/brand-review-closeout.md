@@ -45,7 +45,8 @@ the remaining design-session work; new MVP features are not the next phase.
 
 The recovered September prototype already demonstrated the project-first model.
 The brief now reconciles those original goals with Lattice's later visual and
-interaction decisions. It is the current Warden direction; the historical demos
+interaction decisions. It was the Warden direction until the name was retired
+([DDR-0020](../decisions/0020-retire-warden-marks.md)); the historical demos
 and audits remain dated references. The revised prototype preserves the design
 review; the accepted model is implemented in Warden's merged product slices.
 

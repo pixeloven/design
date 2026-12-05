@@ -48,7 +48,6 @@ export function ThemeSpecimens() {
   const [selected, setSelected] = useState("foundations")
   const [history, setHistory] = useState<string[]>([])
   const [healthOpen, setHealthOpen] = useState(false)
-  const [taskStatus, setTaskStatus] = useState("ready")
   const [email, setEmail] = useState("")
   const [submitted, setSubmitted] = useState(false)
   const resolved = resolveTheme(settings, useSystemScheme())
@@ -69,7 +68,7 @@ export function ThemeSpecimens() {
   return <main className="theme-studio" style={{ ...cssVariables(resolved.tokens), colorScheme: resolved.scheme }} data-scheme={resolved.scheme}>
     <header className="theme-intro">
       <h1>One family. Room for preference.</h1>
-      <p>Cool and Warm set the atmosphere. Acid and Violet mark actions. Try the same controls in Lattice and Warden.</p>
+      <p>Cool and Warm set the atmosphere. Acid and Violet mark actions. Try the same controls in Lattice.</p>
     </header>
     <div className="theme-settings" aria-label="Appearance preferences">
       <Label>Theme<Select value={settings.theme} onChange={event => changePreference("theme", event.target.value)}>{themeNames.map(value => <option key={value} value={value}>{value === "cool" ? "Cool" : "Warm"}</option>)}</Select></Label>
@@ -84,7 +83,6 @@ export function ThemeSpecimens() {
         <Button variant="primary" onClick={() => { setQuery(""); setSelected("foundations"); setHistory([]) }}>Reset exploration</Button>
         <Button onClick={() => setHealthOpen(open => !open)} aria-expanded={healthOpen} aria-controls={`${id}-health`}>Knowledge health</Button>
         <Button disabled>Reindexing unavailable</Button>
-        <a href={`#${id}-warden`}>Jump to Warden</a>
       </div>
       <details className="theme-field-states">
         <summary>Inspect field states</summary>
@@ -125,11 +123,6 @@ export function ThemeSpecimens() {
       </div>
     </section>
 
-    <section className="theme-product" aria-labelledby={`${id}-warden`}>
-      <header className="theme-product-heading"><div><h2 id={`${id}-warden`}>Warden</h2><p className="theme-support">Move a task forward</p></div><span className="theme-support">Epic: Brand foundations</span></header>
-      <div className="theme-task"><div><h3>Prepare application icons</h3><p>Export the approved Inset marks for browser tabs and app launchers.</p><p className="theme-support">Design team · Sample issue</p></div><div className="theme-task-actions"><Label htmlFor={`${id}-status`}>Status</Label><Select id={`${id}-status`} value={taskStatus} onChange={event => setTaskStatus(event.target.value)}><option value="ready">Ready</option><option value="in-progress">In progress</option><option value="done">Done</option></Select><Button variant="primary" disabled={taskStatus === "done"} onClick={() => setTaskStatus(taskStatus === "ready" ? "in-progress" : "done")}>{taskStatus === "ready" ? "Start task" : taskStatus === "in-progress" ? "Complete task" : "Task completed"}</Button></div></div>
-      <p className="theme-task-state" role="status">{taskStatus === "done" ? "Complete: icon exports are ready for review in this sample." : taskStatus === "in-progress" ? "In progress: the design team is preparing the exports." : "Ready: this task can be started."}</p>
-    </section>
     <footer className="theme-footer">Interactive sample data. Appearance preferences are saved only in this browser; these examples do not change a vault or project.</footer>
   </main>
 }

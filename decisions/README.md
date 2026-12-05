@@ -38,10 +38,10 @@ catalogue entries, so a cited `pxo:ddr/` id is checked to resolve.
 
 | Id | Decision | Status |
 | --- | --- | --- |
-| [DDR-0001](0001-pixeloven-parent-family.md) | PixelOven is the parent; Lattice and Warden are products | accepted |
+| [DDR-0001](0001-pixeloven-parent-family.md) | PixelOven is the parent; Lattice and Warden are products | superseded |
 | [DDR-0002](0002-themes-accents-appearance-independent.md) | Cool/Warm themes, Acid/Violet accents and appearance are independent choices | accepted |
 | [DDR-0003](0003-solid-primary-inset-companion.md) | Solid is the primary identity form; Inset is its companion | accepted |
-| [DDR-0004](0004-warden-waymark.md) | Warden's identity is Waymark | accepted |
+| [DDR-0004](0004-warden-waymark.md) | Warden's identity is Waymark | superseded |
 | [DDR-0005](0005-plex-type-roles.md) | Plex Sans for task text, Plex Mono for identifiers and data | accepted |
 | [DDR-0006](0006-primitives-from-tokens.md) | Primitive scales come from tokens; products differ by figure, language and composition | accepted |
 | [DDR-0007](0007-status-meaning-independent-of-accent.md) | Status colours keep their meaning under any accent | accepted |
@@ -57,3 +57,4 @@ catalogue entries, so a cited `pxo:ddr/` id is checked to resolve.
 | [DDR-0017](0017-one-work-status-meaning.md) | One work-status meaning across products, with fixed colour, shape and word | accepted |
 | [DDR-0018](0018-bridge-art-target-voxel.md) | Bridge art target: voxel (Astra rendition); low-poly kept as a reference | accepted |
 | [DDR-0019](0019-token-split-accessible-base-persona-layer.md) | Design tokens split into an accessible base and a light persona layer | accepted |
+| [DDR-0020](0020-retire-warden-marks.md) | Lattice is the one product; Warden's marks are retired | accepted |

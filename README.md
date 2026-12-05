@@ -143,21 +143,16 @@ dropping a scheme from a token. A check that has never failed is not a check.
 
 ## Status
 
-Shared brand foundations are published in tokens 0.6.0 and brand 0.3.0: approved
+Shared brand foundations are published in tokens 0.6.0 and brand 0.4.0: approved
 themes, explicit action/selection roles, Solid/Inset assets and interactive
-Lattice/Warden examples. See the [delivery plan](docs/brand-foundations-plan.md).
+Lattice examples. See the [delivery plan](docs/brand-foundations-plan.md).
 UI 0.1.0 adds Button, Input, Select and Label with strict public
 types and native form behavior. See the [control contract](packages/ui/README.md).
 Lattice has adopted these foundations and shared controls; its accepted redesign
 is complete under [Lattice #383](https://github.com/pixeloven/lattice/issues/383) (private).
-Warden's issue-workflow MVP and shared-foundation adoption are merged in
-[#80](https://github.com/pixeloven/warden/pull/80) (private) and
-[#81](https://github.com/pixeloven/warden/pull/81) (private). It pins brand 0.3.0,
-tokens 0.6.0 and UI 0.1.0, uses Waymark Solid in the header and Inset for icons,
-and preserves System appearance with Cool + Acid defaults. All eight theme
-combinations, shared native controls, the owned workflow and desktop/phone
-viewport checks passed acceptance. No customer deployment or migration occurred;
-release and cutover follow the [versioned implementation handoff](https://github.com/pixeloven/warden/blob/fa4e3369081cc90490e31805547658f0b928925b/docs/mvp-handoff.md) (private).
+Lattice is the one product. The Warden name was retired on December 5, 2026
+([DDR-0020](decisions/0020-retire-warden-marks.md)); brand 0.4.0 removes its marks,
+and the frozen Warden repository keeps its name as history.
 Consumers use explicit package pins and opt into themes and mark variants.
 
 The [brand-family guide](docs/brand-family.md) records the established visual and
@@ -166,6 +161,5 @@ interaction direction. The [closeout plan](docs/brand-review-closeout.md) and
 Documentation publication and Harmony's Storybook refresh remain. Storybook's
 publication target is GitHub Pages (see [Documentation](#documentation));
 `design.lab.pixeloven.com` is not the publication target.
-Storybook's **Studies / Warden** presents the selected Waymark, unselected
-historical alternatives and a synthetic workspace. These studies do not change
-deployed products.
+Storybook's **Studies / Warden** keeps the historical identity study and a
+synthetic workspace. These studies do not change deployed products.

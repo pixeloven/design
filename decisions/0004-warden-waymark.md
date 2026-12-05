@@ -1,7 +1,8 @@
 ---
 id: pxo:ddr/0004
 title: Warden's identity is Waymark
-status: accepted
+status: superseded
+superseded_by: [pxo:ddr/0020]
 date: 2026-10-25
 sources:
   - docs/brand-family.md#established-decisions
@@ -13,7 +14,7 @@ affects:
 
 # DDR-0004: Warden's identity is Waymark
 
-**Status:** accepted · **Date:** 2026-10-25.
+**Status:** superseded by [DDR-0020](0020-retire-warden-marks.md) on 2026-12-05 · **Date:** 2026-10-25.
 **Backfilled** on 2026-11-21. This record adds no new content.
 
 ## Decision

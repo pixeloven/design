@@ -1,8 +1,8 @@
 # @pixeloven/brand
 
-PixelOven is the parent identity; Lattice and Warden are products. Solid is the primary
+PixelOven is the parent identity; Lattice is its product. Solid is the primary
 figure for headers and name lockups. Inset is the companion figure for browser
-tabs, installed apps and avatars. All three identities use the same canonical ink
+tabs, installed apps and avatars. Both identities use the same canonical ink
 and ground tokens. Product identity comes from the figure.
 
 ## Use an asset
@@ -29,10 +29,6 @@ as `@pixeloven/brand/<path>`. `./assets/*` is an alias for `./dist/assets/*`.
 The registry's `assetContract` records color roles, typography and mask padding.
 No consumer needs to reconstruct a mark or typeset a wordmark.
 
-Warden uses the approved **Waymark** figure: an angular W with two open channels
-and a shared central spine. Its Solid and Inset assets follow the same contract
-as PixelOven and Lattice; use `warden` in the asset paths above to resolve them.
-
 | Variant | Asset keys in each `assets.light` / `assets.dark` | Use |
 | --- | --- | --- |
 | Solid | `mark`, `lockup` | Headers, navigation, parent and product signatures |
@@ -58,10 +54,10 @@ declare both explicitly; an external SVG cannot inherit the surrounding page's
 text color.
 
 All SVGs carry a title, `role="img"` and an accessible name. With HTML `<img>`,
-provide the identity name, such as `alt="Warden"`; use empty alt when adjacent text
+provide the identity name, such as `alt="Lattice"`; use empty alt when adjacent text
 already supplies the same name. The SVG title does not replace HTML alt text.
 
-`sources/<variant>/<identity>.svg` are the six approved 64-unit masters with
+`sources/<variant>/<identity>.svg` are the four approved 64-unit masters with
 `currentColor`. They are for controlled inline use and asset generation. They
 are deliberately distinct from the standalone explicit-ink exports. Preserve
 the selected paths, cutouts, stroke width and proportions when embedding them.
@@ -136,11 +132,10 @@ The original `marks/pixeloven.svg`, `marks/lattice.svg`, their `marks[].file`
 values and the public export paths remain unchanged. Existing consumers keep
 their current figures until they explicitly adopt a variant.
 
-Version 0.3.0 adds `marks/warden.svg` as Warden's `file` fallback. It is the
-approved Solid figure with explicit `text.base.dark` light ink on an opaque
-`surface.bg.dark` ground. New consumers should use Warden's appearance-specific
-variants, and its Inset exports for favicons and app icons. This fallback does
-not introduce another Warden figure or depend on the surrounding page's theme.
+Version 0.4.0 retires Warden's marks. `marks/warden.svg`, the `warden` sources,
+every `dist/assets/warden/` export and the `warden` registry entry are removed, so
+paths that resolved in 0.3.0 no longer do. A consumer still showing a Warden mark
+should stay pinned to 0.3.0 until it moves to the Lattice identity.
 
 Pin the published package version and preserve consumer icon URLs when adopting
 the new artwork.
