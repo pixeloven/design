@@ -40,7 +40,8 @@
       "supersedes": [],
       "superseded_by": [],
       "decisions": [
-        "pxo:ddr/0016"
+        "pxo:ddr/0016",
+        "pxo:ddr/0019"
       ],
       "sources": [
         "Bridge accessibility brief, 2026-11-21, sections 3.5 and 4, with its advisor answers (section 8)",
@@ -63,7 +64,8 @@
       "supersedes": [],
       "superseded_by": [],
       "decisions": [
-        "pxo:ddr/0016"
+        "pxo:ddr/0016",
+        "pxo:ddr/0019"
       ],
       "sources": [
         "Bridge accessibility brief, 2026-11-21, sections 1 and 2, with its advisor answers (section 8)",
@@ -682,6 +684,23 @@
       ],
       "sources": [
         "Operator decision, 2026-11-22, on the Bridge art target, from a side-by-side review of the harbour and Low Vesper scenes in voxel (S1) and low-poly (S2)"
+      ]
+    },
+    {
+      "id": "pxo:ddr/0019",
+      "title": "Design tokens split into an accessible base and a light persona layer",
+      "status": "accepted",
+      "date": "2026-11-22",
+      "path": "decisions/0019-token-split-accessible-base-persona-layer.md",
+      "supersedes": [],
+      "superseded_by": [],
+      "affects": [
+        "pxo:a11y/settings",
+        "pxo:a11y/checklist",
+        "packages/tokens"
+      ],
+      "sources": [
+        "Operator decision, 2026-11-22, Bridge art call A9 (verbatim pick: 'Accept all (Recommended)'; answer to A9: 'Yes')"
       ]
     }
   ]

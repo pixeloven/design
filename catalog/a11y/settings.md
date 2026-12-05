@@ -6,7 +6,7 @@ status: proposed
 since: catalog-2026.11
 owners: [design]
 consumers: [bridge]
-decisions: [pxo:ddr/0016]
+decisions: [pxo:ddr/0016, pxo:ddr/0019]
 sources:
   - "Bridge accessibility brief, 2026-11-21, sections 1 and 2, with its advisor answers (section 8)"
   - "Bridge candidates 3 (readable-first) and 5 (keyboard and command-first), which each built all ten settings"
