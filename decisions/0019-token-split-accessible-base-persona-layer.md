@@ -48,7 +48,8 @@ Bridge art calls and answering **Yes** to call A9:
   values.** Whatever the base guarantees for accessibility holds under every
   persona layer.
 - Implementation is follow-up work. This record changes no token, package,
-  component or document; `@pixeloven/tokens` is unchanged until that work lands.
+  component or guidance (the a11y settings and checklist entries only gain a
+  link back to it); `@pixeloven/tokens` is unchanged until that work lands.
 - Open, and not decided here:
   - exactly where the boundary between the base and a persona layer falls,
     and which values count as accessibility-relevant;
