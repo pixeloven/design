@@ -490,7 +490,8 @@ keyboards and named assistive technology remain follow-ups.
 The [updated implementation handoff](https://github.com/pixeloven/warden/blob/fa4e3369081cc90490e31805547658f0b928925b/docs/mvp-handoff.md) (private)
 records reproduction and customer cutover limits. The remaining design-session
 work is documentation publication, then Harmony's Homepage/Storybook refresh.
-Homepage already links to `https://design.lab.pixeloven.com`. Lattice lifecycle
+Documentation is now published at <https://pixeloven.github.io/design/>, and
+the docs image is retired. Lattice lifecycle
 work remains in its separate session.
 
 ### October 24: owned MVP acceptance and implementation handoff

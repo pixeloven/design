@@ -113,6 +113,5 @@ this with deliberately broken fixtures.
 - **No evidence directories.** Screenshots and command output belong in review
   attachments, not source control.
 - **Moving a file that something imports.** The Warden study sources are read by
-  `apps/docs` and copied into the docs image; a move must update
-  `apps/docs/stories/`, `apps/docs/Dockerfile` and the docs-image workflow
-  paths, and leave a pointer at the old path.
+  `apps/docs`; a move must update `apps/docs/stories/` and leave a pointer at
+  the old path.

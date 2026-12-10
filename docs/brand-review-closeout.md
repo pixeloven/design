@@ -57,15 +57,12 @@ review; the accepted model is implemented in Warden's merged product slices.
    HTTP 200 does not prove its components rendered. Keep the experimental
    historical identity alternatives and synthetic workspace separate from
    published references.
-2. **Refresh Harmony last.** Read-only inspection on October 25 found that
-   Homepage already links to `https://design.lab.pixeloven.com`, but the running
-   documentation image predates the current foundations. Its Marks page throws
-   `React is not defined`. Use a verified new documentation digest in Harmony's
-   deployment and verify Introduction, Marks, Themes, Scales and representative
-   controls in a browser. Homepage's stylesheet still owns literal palette
-   values; its token adoption must not be claimed as complete. Recheck the live
-   state after the operator's separate cluster-hardening work before preparing
-   any deployment change. No cluster changes were made during this review.
+2. **Point Homepage at the Pages site — decided December 10.** The
+   documentation container image is retired: its workflow and Dockerfile were
+   removed, and no new digest will be deployed. The Homepage tile points at
+   <https://pixeloven.github.io/design/> instead; that change lives in the
+   homelab repository, not here. Homepage's stylesheet still owns literal
+   palette values; its token adoption must not be claimed as complete.
 
 ## Warden foundation adoption — completed October 25
 
