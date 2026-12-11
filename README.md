@@ -158,8 +158,8 @@ Consumers use explicit package pins and opt into themes and mark variants.
 The [brand-family guide](docs/brand-family.md) records the established visual and
 interaction direction. The [closeout plan](docs/brand-review-closeout.md) and
 [Warden design brief](docs/warden-design-brief.md) record delivery and its limits.
-Documentation publication and Harmony's Storybook refresh remain. Storybook's
-publication target is GitHub Pages (see [Documentation](#documentation));
-`design.lab.pixeloven.com` is not the publication target.
+Storybook is published on GitHub Pages at <https://pixeloven.github.io/design/>
+(see [Documentation](#documentation)); the old documentation container image is
+retired, and the homelab Homepage dashboard links to the Pages site.
 Storybook's **Studies / Warden** keeps the historical identity study and a
 synthetic workspace. These studies do not change deployed products.
