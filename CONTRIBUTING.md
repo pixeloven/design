@@ -4,6 +4,8 @@
 
 The maintainer decides every merge along two dimensions: **alignment** and **risk and complexity**.
 
+No agent merges a pull request. Every merge, low risk included, waits for the maintainer's merge word, because the project keeps Ask before merging on. The two dimensions tell the maintainer how closely to read each change.
+
 ### Alignment: is this what was asked for?
 
 - When a request leaves real room for interpretation, ask the maintainer before you build. The cases are two reasonable designs, an unstated trade-off, or a scope boundary you would have to guess. Ambiguous requirements are a decision to settle, not something to resolve in a pull request.
@@ -27,7 +29,7 @@ A change is **low** risk only when every gate holds:
 
 | | Low (all gates hold) | Medium (gate 2, 3, 5 or 6 fails) | High (gate 4 or 7 fails, or destructive or irreversible) |
 |---|---|---|---|
-| **Clearly aligned** | **Auto:** an authorized agent may merge it, records it in the merge log, and tells the maintainer afterwards | **Approve:** a one-line summary and a link; wait for the maintainer's merge word | **Review:** the maintainer reads the change before any merge word |
+| **Clearly aligned** | **Quick approve:** a one-line summary and a link; the maintainer merges on their word | **Approve:** a one-line summary and a link, naming the failed gate; the maintainer merges on their word | **Review:** the maintainer reads the change before any merge word |
 | **Alignment unclear** | **Decision:** ask the maintainer the requirement question; the pull request waits | Decision | Decision |
 
 Never waive a failing or missing check unless the maintainer names that check. When torn between two levels, use the stricter one.
